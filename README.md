@@ -19,10 +19,10 @@ El resto de paquetes de python deberian de estar ya instalados por defecto.
 Puedes ejecutar todo de golpe con un solo comando:
 
 ```
-sh ejecutar_todo [num]
+sh ejecutar_todo <num>
 ```
 
-Opcionalmente, sustituye ```num``` por el numero de caminos que quieres comprobar. Por defecto se comprobaran **2000 caminos**.
+Opcionalmente, sustituye ```<num>``` por el numero de caminos que quieres comprobar. Por defecto se comprobaran **2000 caminos**.
 
 # Ejecución manual
 
