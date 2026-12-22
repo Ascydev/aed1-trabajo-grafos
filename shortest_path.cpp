@@ -1,6 +1,6 @@
 /*
 
-Compilalo con:
+Cómo compilarlo: 
 g++ -O3 -std=c++17 shortest_path.cpp -o shortest_path
 
 Al programa compilado se le pueden pasar argumentos. 
