@@ -314,7 +314,9 @@ int main(int argc, char* argv[]) {
 
         cout << "Buscando ruta mas corta entre " << source_arg << " y " << target_arg << "..." << endl;
 
-        vector<NodeId> path = shortestPath(graph, source_arg, target_arg);
+        vector<NodeId> path = (!use_dijkstra_arg) 
+                ? shortestPath(graph, source_arg, target_arg)
+                : shortestPathDijkstra(graph, source_arg, target_arg);
 
         print_path_info(path, source_arg, target_arg);
     }
