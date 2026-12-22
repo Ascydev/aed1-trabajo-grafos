@@ -1,9 +1,10 @@
 /*
-He generado este codigo de una sin pensar mucho.
-Segun la IA, este codigo utiliza un algoritmo de busqueda en anchura/amplitud.
 
 Compilalo con:
 g++ -O3 -std=c++17 shortest_path.cpp -o shortest_path
+
+Al programa compilado se le pueden pasar argumentos. 
+Ejecuta el programa sin argumentos para ver su uso.
 
 */
 
@@ -56,6 +57,7 @@ void print_path_info(const vector<NodeId>& path, NodeId& source, NodeId& target)
 }
 
 // Cargar grafo desde archivo
+//allSources y allTargets sirven para devolver una lista (vector) de todos los sources y todos los targets posibles hallados en el dataset.
 Graph loadGraph(const string& filename, vector<NodeId>& allSources, vector<NodeId>& allTargets) {
     Graph graph;
 
